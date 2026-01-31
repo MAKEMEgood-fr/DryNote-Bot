@@ -1,0 +1,140 @@
+{
+    "bot": "DryNote",
+    "prefix": "/",
+    "commands": [
+        {
+            "name": "kick",
+            "type": "moderation",
+            "action": "kick user"
+        },
+        {
+            "name": "ban",
+            "type": "moderation",
+            "action": "ban user"
+        },
+        {
+            "name": "mute",
+            "type": "moderation",
+            "action": "mute user"
+        },
+        {
+            "name": "unmute",
+            "type": "moderation",
+            "action": "unmute user"
+        },
+        {
+            "name": "warn",
+            "type": "moderation",
+            "action": "warn user"
+        },
+        {
+            "name": "clear",
+            "type": "moderation",
+            "action": "delete messages"
+        },
+        {
+            "name": "lock",
+            "type": "moderation",
+            "action": "lock channel"
+        },
+        {
+            "name": "unlock",
+            "type": "moderation",
+            "action": "unlock channel"
+        },
+        {
+            "name": "userinfo",
+            "type": "utility",
+            "action": "show user info"
+        },
+        {
+            "name": "serverinfo",
+            "type": "utility",
+            "action": "show server info"
+        },
+        {
+            "name": "role",
+            "type": "utility",
+            "action": "add role"
+        },
+        {
+            "name": "removerole",
+            "type": "utility",
+            "action": "remove role"
+        },
+        {
+            "name": "ping",
+            "type": "utility",
+            "action": "reply pong"
+        },
+        {
+            "name": "help",
+            "type": "utility",
+            "action": "list commands"
+        },
+        {
+            "name": "say",
+            "type": "fun",
+            "action": "repeat message"
+        },
+        {
+            "name": "avatar",
+            "type": "fun",
+            "action": "show avatar"
+        },
+        {
+            "name": "servericon",
+            "type": "fun",
+            "action": "show server icon"
+        },
+        {
+            "name": "roll",
+            "type": "fun",
+            "action": "roll dice"
+        },
+        {
+            "name": "coinflip",
+            "type": "fun",
+            "action": "flip coin"
+        }
+    ],
+    "features": {
+        "reaction_roles": [
+            {
+                "message_id": "REPLACE_WITH_MESSAGE_ID",
+                "roles": [
+                    {
+                        "emoji": "\u2705",
+                        "role_name": "Member"
+                    },
+                    {
+                        "emoji": "\ud83c\udfa8",
+                        "role_name": "Artist"
+                    },
+                    {
+                        "emoji": "\ud83d\udc8e",
+                        "role_name": "VIP"
+                    }
+                ]
+            }
+        ],
+        "anti_raid": {
+            "enabled": true,
+            "actions": [
+                {
+                    "trigger": "new_account_join",
+                    "condition": "account_age<7days",
+                    "action": "mute"
+                },
+                {
+                    "trigger": "mass_join_detected",
+                    "action": "notify_admins"
+                },
+                {
+                    "trigger": "spam_detected",
+                    "action": "mute"
+                }
+            ]
+        }
+    }
+}
